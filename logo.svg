@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="60">
+  <rect width="220" height="60" rx="12" fill="#0d6efd"></rect>
+  <circle cx="30" cy="30" r="12" fill="white"></circle>
+  <text x="55" y="38" font-size="28" font-family="Arial" font-weight="bold" fill="white">
+    ITECH
+  </text>
+</svg>
